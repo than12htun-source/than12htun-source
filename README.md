@@ -14,7 +14,8 @@ Now based in **Kitee, Finland**, I am specialising in Information and Communicat
 * **[farm_weather](https://github.com)** — Myanmar Farmer Weather PWA: Burmese-language 7-day forecast, crop advice by growth stage, weather-risk warnings, 26 regions plus GPS, and offline cache. Built with Open-Meteo data and Next.js.
 * **[Fi_En_Mm_Translator](https://github.com)** — Finnish–English–Myanmar translator built with Next.js, supporting language learning and agricultural communication across the three languages I work in.
 * **[field-scouting-pwa](https://github.com/than12htun-source/field-scouting-pwa)** — Trilingual (EN/FI/MM) offline-first Field Observation & Crop Scouting PWA for growers, students, and researchers (Next.js, TypeScript, Supabase).
-* **rice-descriptor-collector** — Web application for rice descriptor and agricultural research data collection with multi-accession management, replication tracking, photo capture, and CSV export.
+* **[rice-descriptor-collector](https://github.com/than12htun-source/rice-descriptor-collector)** — Web application for rice descriptor and agricultural research data collection with multi-accession management, replication tracking, photo capture, and CSV export.
+
 
 
 
