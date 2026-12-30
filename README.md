@@ -13,6 +13,7 @@ Now based in **Kitee, Finland**, I am specialising in Information and Communicat
 * **[Suomi Mansikka Master](https://github.com)** — Bilingual (Finnish/English) Finnish strawberry-growing guide built with Next.js, Tailwind CSS, and Supabase: cropping calendar, cultivars and zones, soil and water management, tunnel systems, pest and disease management, an Open-Meteo weather card with farm cautions, and preliminary AI photo assessment against a local pest/disease catalogue. Includes Vitest unit tests and documented known limits.
 * **[farm_weather](https://github.com)** — Myanmar Farmer Weather PWA: Burmese-language 7-day forecast, crop advice by growth stage, weather-risk warnings, 26 regions plus GPS, and offline cache. Built with Open-Meteo data and Next.js.
 * **[Fi_En_Mm_Translator](https://github.com)** — Finnish–English–Myanmar translator built with Next.js, supporting language learning and agricultural communication across the three languages I work in.
+* **[field-scouting-pwa](https://github.com/than12htun-source/field-scouting-pwa)** — Trilingual (EN/FI/MM) offline-first Field Observation & Crop Scouting PWA for growers, students, and researchers (Next.js, TypeScript, Supabase).
 
 > *Also in development (not yet public):* a trilingual field-scouting PWA for growers, students, and researchers, and an ESP32 hydroponic sensor system with a Next.js dashboard.
 
